@@ -1,0 +1,6 @@
+{
+  "name": "Bug Sound Safari",
+  "description": "A colorful 5-question insect sound matching game with playful sound effects for KG-A kindergarten students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
